@@ -1,0 +1,354 @@
+    * {
+        padding: 0%;
+        margin: 0%;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .cursor {
+        height: 18px;
+        width: 18px;
+        background-color: #bcd4fd;
+        border-radius: 50%;
+        /* clip-path: polygon(50% 0%, 0% 100%, 100% 100%); */
+        position: fixed;
+        pointer-events: none;
+        z-index: 1000;
+    }
+
+    @media screen and (max-width:480px) {
+        .cursor {
+            display: none;
+        }
+    }
+
+    .sec-1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 2vw 2vw;
+        background: #000;
+    }
+
+    @media screen and (max-width:743px) {
+        #search {
+            display: none;
+        }
+
+        .bibi-search {
+            display: none;
+        }
+    }
+
+    .bibi-justify {
+        color: white;
+        height: 25px;
+        cursor: pointer;
+        width: 25px;
+    }
+
+    #h-0 {
+        color: white;
+        font-size: 40px;
+    }
+
+    .div-4 {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .bibi-cart {
+        cursor: pointer;
+    }
+
+    .div-5 {
+        height: 100%;
+        width: 21vw;
+        background: rgb(235, 231, 231);
+        position: absolute;
+        left: -21vw;
+        top: 0%;
+        display: flex;
+        flex-direction: column;
+        z-index: 1;
+        padding: 10vw 3vw;
+        gap: 10px;
+    }
+
+    #a-6 {
+        text-decoration: none;
+        color: #000;
+        font-size: 17px;
+        font-weight: 400;
+    }
+
+    .bibi-x {
+        height: 40px;
+        width: 40px;
+        position: absolute;
+        left: 2vw;
+        top: 2vw;
+        color: white;
+        cursor: pointer;
+        color: black;
+    }
+
+    .bibi-cart {
+        color: white;
+    }
+
+    .sec-3 {
+        display: flex;
+        justify-content: space-evenly;
+        background-color: rgba(235, 235, 235, 0.829);
+        padding: 1vw 2vw;
+    }
+
+    #a-1,
+    #a-2,
+    #a-3,
+    #a-4,
+    #a-5 {
+        color: #000;
+        text-decoration: none;
+        font-size: 17px;
+        font-weight: 400;
+    }
+
+    #a-1::after {
+        content: "";
+        width: 0%;
+        border-bottom: 3px solid black;
+        display: block;
+        transition: 0.3s;
+    }
+
+    #a-1:hover::after {
+        width: 100%;
+    }
+
+    #a-2::after {
+        content: "";
+        width: 0%;
+        border-bottom: 3px solid black;
+        display: block;
+        transition: 0.4s;
+    }
+
+    #a-2:hover::after {
+        width: 100%;
+    }
+
+    #a-3::after {
+        content: "";
+        width: 0%;
+        border-bottom: 3px solid black;
+        display: block;
+        transition: 0.4s;
+    }
+
+    #a-3:hover::after {
+        width: 100%;
+    }
+
+    #a-4::after {
+        content: "";
+        width: 0%;
+        border-bottom: 3px solid black;
+        display: block;
+        transition: 0.4s;
+    }
+
+    #a-4:hover::after {
+        width: 100%;
+    }
+
+    #a-5::after {
+        content: "";
+        width: 0%;
+        border-bottom: 3px solid black;
+        display: block;
+        transition: 0.4s;
+    }
+
+    #a-5:hover::after {
+        width: 100%;
+    }
+
+    @media screen and (max-width:743px) {
+        #h-0 {
+            font-size: 28px;
+        }
+
+        .bibi-justify {
+            height: 23px;
+        }
+
+        .bibi-cart {
+            height: 23px;
+        }
+
+        .bibi-x {
+            height: 35px;
+        }
+
+        .sec-3 {
+            height: 4vh;
+            align-items: center;
+        }
+
+        #a-1,
+        #a-2,
+        #a-3,
+        #a-4,
+        #a-5 {
+            color: #000;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        .div-5 {
+            width: 50vw;
+            left: -50vw;
+            padding: 20vw 9vw;
+        }
+
+    }
+
+    .section {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+        margin: 5% auto;
+        width: 90%;
+        max-width: 1200px;
+    }
+
+    .card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        background: #fff;
+        /* border: 1px solid #ddd; */
+        border-radius: 15px;
+        padding: 25px;
+        box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+        transition: 0.3s ease-in-out;
+    }
+
+    /* 
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+    } */
+
+    .card:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .card img {
+        width: 100%;
+        aspect-ratio: 1/1;
+        object-fit: contain;
+    }
+
+    .card-content {
+        width: 100%;
+    }
+
+    .card-content h2 {
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 12px;
+        color: #111;
+    }
+
+    .card-content p {
+        font-size: 16px;
+        color: #555;
+        margin-bottom: 15px;
+        line-height: 1.5;
+    }
+
+    .card-content ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .card-content ul li {
+        margin-bottom: 8px;
+        font-size: 15px;
+        color: #333;
+        display: flex;
+        align-items: center;
+    }
+
+    .card-content ul li::before {
+        content: "✔";
+        margin-right: 8px;
+        color: #27ae60;
+        font-weight: bold;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .card {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .card:nth-child(even) {
+            flex-direction: column;
+        }
+
+        .card img,
+        .card-content {
+            width: 100%;
+        }
+
+        .card-content {
+            margin-top: 20px;
+        }
+    }
+    
+ .sec-9 {
+    background: #0f0f0f;
+    display: flex;
+    justify-content: space-around;
+    height: 6vh;
+    align-items: center;
+}
+
+.div-15 {
+    color: rgb(146, 146, 146);
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.div-16 {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.bibi-instagram {
+    color: rgb(255, 78, 161);
+    height: 30px;
+    width: 20px;
+
+}
+
+.bibi-tiktok {
+    color: rgb(134, 134, 134);
+    height: 30px;
+    width: 20px;
+
+} 

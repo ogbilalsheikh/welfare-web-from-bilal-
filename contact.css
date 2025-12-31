@@ -1,0 +1,377 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+.star{
+    color: rgb(255, 166, 0);
+}
+.cursor {
+    height: 18px;
+    width: 18px;
+    background-color: #bcd4fd;
+    border-radius: 50%;
+    /* clip-path: polygon(50% 0%, 0% 100%, 100% 100%); */
+    position: fixed;
+    pointer-events: none;
+    z-index: 1000;
+}
+@media screen and (max-width:480px) {
+    .cursor {
+        display: none;
+    }
+}
+
+.sec-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vw 2vw;
+    background: #000;
+}
+
+@media screen and (max-width:743px) {
+    #search {
+        display: none;
+    }
+
+    .bibi-search {
+        display: none;
+    }
+}
+
+.bibi-justify {
+    color: white;
+    height: 25px;
+    cursor: pointer;
+    width: 25px;
+}
+
+#h-0 {
+    color: white;
+    font-size: 40px;
+}
+
+.div-4 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.bibi-cart {
+    cursor: pointer;
+}
+
+.div-5 {
+    height: 100%;
+    width: 21vw;
+    background: rgb(235, 231, 231);
+    position: absolute;
+    left: -21vw;
+    top: 0%;
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+    padding: 10vw 3vw;
+    gap: 10px;
+}
+
+#a-6 {
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.bibi-x {
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    left: 2vw;
+    top: 2vw;
+    color: white;
+    cursor: pointer;
+    color: black;
+}
+
+.bibi-cart {
+    color: white;
+}
+
+.sec-3 {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(235, 235, 235, 0.829);
+    padding: 1vw 2vw;
+}
+
+#a-1,
+#a-2,
+#a-3,
+#a-4,
+#a-5 {
+    color: #000;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+#a-1::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.3s;
+}
+
+#a-1:hover::after {
+    width: 100%;
+}
+
+#a-2::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-2:hover::after {
+    width: 100%;
+}
+
+#a-3::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-3:hover::after {
+    width: 100%;
+}
+
+#a-4::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-4:hover::after {
+    width: 100%;
+}
+
+#a-5::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-5:hover::after {
+    width: 100%;
+}
+@media screen and (max-width:743px) {
+    #h-0 {
+        font-size: 28px;
+    }
+
+    .bibi-justify {
+        height: 23px;
+    }
+
+    .bibi-cart {
+        height: 23px;
+    }
+
+    .bibi-x {
+        height: 35px;
+    }
+
+    .sec-3 {
+        height: 4vh;
+        align-items: center;
+    }
+
+    #a-1,
+    #a-2,
+    #a-3,
+    #a-4,
+    #a-5 {
+        color: #000;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .div-5 {
+        width: 50vw;
+        left: -50vw;
+        padding: 20vw 9vw;
+    }
+
+}
+   .contact-container {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(6px);
+      padding: 40px 20px;
+      border-radius: 15px;
+      max-width: 600px;
+      width: 100%;
+      margin: auto;
+      margin-top: 10%;
+      margin-bottom: 10%;
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .contact-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #222;
+    }
+
+    .contact-container p {
+      text-align: center;
+      font-size: 15px;
+      margin-bottom: 25px;
+      color: #444;
+    }
+
+    .contact-container form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact-container input,
+    .contact-container textarea {
+      width: 100%; 
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .contact-container textarea {
+      resize: none; 
+    }
+
+    .contact-container input:focus,
+    .contact-container textarea:focus {
+      border-color: #111;
+    }
+
+    .contact-container button {
+      padding: 12px;
+      background: #111;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-container button:hover {
+      background: #333;
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .contact-container {
+        padding: 50px 20px;
+        margin-top: 10%;
+        margin-bottom: 14%;
+      }
+      .contact-container h2 {
+        font-size: 22px;
+      }
+    }
+    
+.bibi-instagram {
+    color: rgb(255, 78, 161);
+    height: 30px;
+    width: 20px;
+
+}
+
+.bibi-tiktok {
+    color: rgb(134, 134, 134);
+    height: 30px;
+    width: 20px;
+
+}
+.sec-9 {
+    background: #0f0f0f;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 15px; 
+    flex-wrap: wrap;  
+}
+
+.div-15 {
+    color: rgb(146, 146, 146);
+    font-size: 17px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.div-16 {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.quick-contact {
+    background: #ffffff;        
+    padding: 20px 25px;           
+    border-radius: 12px;         
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);  
+    max-width: 350px;             
+    margin: 20px auto;            
+    font-family: 'Poppins', sans-serif;
+}
+
+.quick-contact h3 {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 15px;
+    border-left: 4px solid #ff6600;   
+    padding-left: 8px;
+}
+
+.quick-contact p {
+    font-size: 15px;
+    color: #444;
+    margin: 8px 0;
+}
+
+.quick-contact strong {
+    color: #ff6600;   /* brand highlight color */
+}
+
+/* ✅ Responsive */
+@media (max-width: 600px) {
+    .quick-contact {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .quick-contact h3 {
+        font-size: 18px;
+    }
+}

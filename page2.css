@@ -1,0 +1,412 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.cursor {
+    height: 18px;
+    width: 18px;
+    background-color: #bcd4fd;
+    border-radius: 50%;
+    /* clip-path: polygon(50% 0%, 0% 100%, 100% 100%); */
+    position: fixed;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+@media screen and (max-width:480px) {
+    .cursor {
+        display: none;
+    }
+}
+
+.sec-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vw 2vw;
+    background: #000;
+}
+
+@media screen and (max-width:743px) {
+    #search {
+        display: none;
+    }
+
+    .bibi-search {
+        display: none;
+    }
+}
+
+.bibi-justify {
+    color: white;
+    height: 25px;
+    cursor: pointer;
+    width: 25px;
+}
+
+#h-0 {
+    color: white;
+    font-size: 40px;
+}
+
+.div-4 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.bibi-cart {
+    cursor: pointer;
+}
+
+.div-5 {
+    height: 100%;
+    width: 21vw;
+    background: rgb(235, 231, 231);
+    position: absolute;
+    left: -21vw;
+    top: 0%;
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+    padding: 10vw 3vw;
+    gap: 10px;
+}
+
+#a-6 {
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.bibi-x {
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    left: 2vw;
+    top: 2vw;
+    color: white;
+    cursor: pointer;
+    color: black;
+}
+
+.bibi-cart {
+    color: white;
+}
+
+.sec-3 {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(235, 235, 235, 0.829);
+    padding: 1vw 2vw;
+}
+
+#a-1,
+#a-2,
+#a-3,
+#a-4,
+#a-5 {
+    color: #000;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+#a-1::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.3s;
+}
+
+#a-1:hover::after {
+    width: 100%;
+}
+
+#a-2::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-2:hover::after {
+    width: 100%;
+}
+
+#a-3::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-3:hover::after {
+    width: 100%;
+}
+
+#a-4::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-4:hover::after {
+    width: 100%;
+}
+
+#a-5::after {
+    content: "";
+    width: 0%;
+    border-bottom: 3px solid black;
+    display: block;
+    transition: 0.4s;
+}
+
+#a-5:hover::after {
+    width: 100%;
+}
+
+@media screen and (max-width:743px) {
+    #h-0 {
+        font-size: 28px;
+    }
+
+    .bibi-justify {
+        height: 23px;
+    }
+
+    .bibi-cart {
+        height: 23px;
+    }
+
+    .bibi-x {
+        height: 35px;
+    }
+
+    .sec-3 {
+        height: 4vh;
+        align-items: center;
+    }
+
+    #a-1,
+    #a-2,
+    #a-3,
+    #a-4,
+    #a-5 {
+        color: #000;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .div-5 {
+        width: 50vw;
+        left: -50vw;
+        padding: 20vw 9vw;
+    }
+
+}
+
+.sec-9 {
+    background: #0f0f0f;
+    display: flex;
+    justify-content: space-around;
+    height: 6vh;
+    align-items: center;
+}
+
+.div-15 {
+    color: rgb(146, 146, 146);
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.div-16 {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.bibi-instagram {
+    color: rgb(255, 78, 161);
+    height: 30px;
+    width: 20px;
+
+}
+
+.bibi-tiktok {
+    color: rgb(134, 134, 134);
+    height: 30px;
+    width: 20px;
+
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin: 6% 0% ;
+    justify-content: center;
+}
+
+.left-section {
+    display: flex;
+    gap: 15px;
+}
+
+.big-image {
+    width: 350px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.thumbnail-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.thumbnail-list img {
+    width: 60px;
+    height: auto;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 2px solid transparent;
+}
+
+.thumbnail-list img.active {
+    border-color: black;
+}
+
+.right-section {
+    max-width: 400px;
+}
+
+.product-title {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+@media screen and (max-width:500px) {
+    .product-title{
+        font-size:31px ;
+    }
+    .big-image{
+    width: 250px;
+    }
+    .container{
+        gap: 50px;
+    }
+}
+.price {
+    font-size: 18px;
+    color: #444;
+    margin-top: 10px;
+    font-weight: 400;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 15px;
+}
+@media screen and (max-width:500px) {
+.price {
+    font-size: 13px;
+}
+#div-pc p {
+    font-weight: 700;
+    font-size: 13px;
+}
+}
+.color {
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+#div-pc {
+    display: flex;
+    gap: 3px;
+    flex-direction: row;
+}
+
+#div-pc p {
+    font-weight: 700;
+    font-size: 16px;
+}
+@media screen and (max-width:500px) {
+
+#div-pc p {
+    font-weight: 700;
+    font-size: 13px;
+}
+#div-pc strong {
+    font-weight: 700;
+    font-size: 13px;
+}
+}
+#div-pc strong {
+    font-weight: 600;
+}
+
+.size-options button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+}
+
+.add-to-bag {
+    margin-top: 20px;
+    padding: 12px;
+    background: black;
+    color: white;
+    border: 2px solid black;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .left-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .thumbnail-list {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+#btn-1:hover {
+    background: #000;
+    color: #fff;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+.add-to-bag:hover {
+    border: 2px solid black;
+    background: #fff;
+    border-radius: 5px;
+    color: #000;
+    transition: 0.4s;
+
+}
